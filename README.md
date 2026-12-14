@@ -497,4 +497,6 @@ The Plinth process starts but no window shows up. Most often this is a GPU drive
 
 Plinth is a tool for personal, private use only. You are solely responsible for ensuring your downloads comply with YouTube's [Terms of Service](https://www.youtube.com/t/terms) and the copyright laws of your jurisdiction. Do not use Plinth to download, reproduce, or distribute content you do not have the right to use. The developers are not liable for any misuse.
 
-MIT License · Made with care by <a href="https://github.com/fabwaseem">Waseem Anjum</a>
+Related repositories: [plinth-web](https://github.com/fabwaseem/plinth-web) (website) · [homebrew-plinth](https://github.com/fabwaseem/homebrew-plinth) · [scoop-bucket](https://github.com/fabwaseem/scoop-bucket) · [plinth-runtime-binaries](https://github.com/fabwaseem/plinth-runtime-binaries)
+
+MIT License · Built by [Waseem Anjum](https://fabwaseem.com)
